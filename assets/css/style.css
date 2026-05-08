@@ -229,3 +229,21 @@ footer p:not(.copyright){
     border-radius: 8px;
     cursor: pointer;
 }
+
+@media (max-width: 768px){
+    header{
+        padding: 20px 10px;
+    }
+    
+    #banner{
+        padding: o 20px;
+    }
+
+    #destaques{
+        padding: 100px 10px;
+    }
+
+    #main-produto{
+        padding: 50px 10px;
+    }
+}
